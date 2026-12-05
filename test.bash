@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (c) 2026 RYOTA OKANO
+# SPDX-License-Identifier: MIT
 
 echo "Start Python tests"
 
