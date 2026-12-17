@@ -62,7 +62,8 @@ $ ./test.bash
 
 ## ライセンス / License
 
-MIT License
+- MIT License
+- Copyright (c) 2026 RYOTA OKANO
 
 ## 作者 / Author
 
