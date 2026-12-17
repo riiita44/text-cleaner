@@ -34,18 +34,31 @@ $ chmod +x text_cleaner test.bash
 
 ```bash
 $ echo "Hello   " | ./text_cleaner
+Hello
 ```
 
 ### 重複行の削除
 
 ```bash
 $ printf "Apple\nBanana\nApple\n" | ./text_cleaner -r
+Apple
+Banana
 ```
 
 ### 空行の削除
 
 ```bash
 $ printf "Apple\n\nBanana\n" | ./text_cleaner -e
+Apple
+Banana
+```
+
+### 重複行と空行の同時削除
+
+```bash
+$ printf "Apple\n\nBanana\nApple\n" | ./text_cleaner -r -e
+Apple
+Banana
 ```
 
 ### ヘルプ
@@ -53,6 +66,14 @@ $ printf "Apple\n\nBanana\n" | ./text_cleaner -e
 ```bash
 $ ./text_cleaner -h
 ```
+
+## オプション / Options
+
+| オプション | 説明 |
+|---|---|
+| `-r` | 重複した行を削除する |
+| `-e` | 空行をすべて削除する |
+| `-h` | ヘルプを表示する |
 
 ## テスト / Tests
 
