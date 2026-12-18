@@ -105,6 +105,19 @@ class TestTextCleaner(unittest.TestCase):
         self.assertEqual(result.returncode, 0)
         self.assertEqual(result.stdout, "Hello\nPython\n")
 
+    def test_invalid_option(self):
+        """不正なオプションを指定した場合の処理"""
+        result = subprocess.run(
+            ["./text_cleaner", "--invalid"],
+            input="Hello\n",
+            text=True,
+            capture_output=True
+        )
+
+        self.assertNotEqual(result.returncode, 0)
+        self.assertNotEqual(result.stderr, "")
+        self.assertEqual(result.stdout, "")
+
 
 if __name__ == "__main__":
     unittest.main()
