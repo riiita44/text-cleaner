@@ -2,12 +2,9 @@
 
 ## 概要 / Overview
 
-日本語：
 
 Text Cleanerは、テキストの行末の空白や連続する空行を整理するPython製コマンドラインツールです。  
 重複した行の削除や空行の削除にも対応しています。
-
-English:
 
 Text Cleaner is a Python command-line tool that cleans trailing whitespace and repeated blank lines.  
 It also supports removing duplicate lines and empty lines.
@@ -30,14 +27,14 @@ $ chmod +x text_cleaner test.bash
 
 ## 使用方法 / Usage
 
-### 通常のテキスト整理
+### 通常のテキスト整理 / Basic Text Cleaning
 
 ```bash
 $ echo "Hello   " | ./text_cleaner
 Hello
 ```
 
-### 重複行の削除
+### 重複行の削除/ Remove Duplicate Lines
 
 ```bash
 $ printf "Apple\nBanana\nApple\n" | ./text_cleaner -r
@@ -45,7 +42,7 @@ Apple
 Banana
 ```
 
-### 空行の削除
+### 空行の削除 / Remove Empty Lines
 
 ```bash
 $ printf "Apple\n\nBanana\n" | ./text_cleaner -e
@@ -53,7 +50,7 @@ Apple
 Banana
 ```
 
-### 重複行と空行の同時削除
+### 重複行と空行の同時削除/ Remove Duplicate and Empty Lines
 
 ```bash
 $ printf "Apple\n\nBanana\nApple\n" | ./text_cleaner -r -e
@@ -61,7 +58,7 @@ Apple
 Banana
 ```
 
-### ヘルプ
+### ヘルプ / Help
 
 ```bash
 $ ./text_cleaner -h
@@ -69,11 +66,11 @@ $ ./text_cleaner -h
 
 ## オプション / Options
 
-| オプション | 説明 |
+| オプション / Option | 説明 / Description |
 |---|---|
-| `-r` | 重複した行を削除する |
-| `-e` | 空行をすべて削除する |
-| `-h` | ヘルプを表示する |
+| `-r` | 重複した行を削除する / Remove duplicate lines |
+| `-e` | 空行をすべて削除する / Remove all empty lines |
+| `-h` | ヘルプを表示する / Show help |
 
 ## テスト / Tests
 
